@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Attendance System | ITS Ghaziabad</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <img src="download.jpg" alt="ITS Ghaziabad Logo" class="logo" />
+      <div class="college-info">
+        <h2>Institute of Technology & Science, Mohan Nagar, Ghaziabad</h2>
+        <p>NAAC Accredited A+ Grade Institute | Estd. 1995</p>
+      </div>
+    </div>
+    <h1>Student Attendance System</h1>
+  </header>
+
+  <main>
+    <section class="add-student">
+      <input type="text" id="studentName" placeholder="Enter Student Name" />
+      <input type="text" id="rollNumber" placeholder="Enter Roll Number" />
+      <button onclick="addStudent()">Add Student</button>
+    </section>
+
+    <!-- Date Picker -->
+    <section class="date-section">
+      <label>Select Date: </label>
+      <input type="date" id="attendanceDate" />
+    </section>
+
+    <section>
+      <table id="attendanceTable">
+        <thead>
+          <tr>
+            <th>Roll No</th>
+            <th>Student Name</th>
+            <th>Present</th>
+            <th>Absent</th>
+          </tr>
+        </thead>
+        <tbody id="studentList"></tbody>
+      </table>
+    </section>
+
+    <section class="buttons">
+      <button onclick="saveAttendance()">Save Attendance</button>
+      <button onclick="showWeeklyReport()">Last 7 Days Report</button>
+      <button onclick="clearAll()">Clear All</button>
+    </section>
+
+    <section id="report" class="report"></section>
+  </main>
+
+  <footer>
+    <p>© 2025 Student Attendance System | Created by Anas & Team | ITS Ghaziabad</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

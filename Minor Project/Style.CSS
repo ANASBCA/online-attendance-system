@@ -1,0 +1,131 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f8f9fa;
+  margin: 0;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #fff;
+  border-bottom: 4px solid #b30000;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  width: 80px;
+}
+
+.college-info h2 {
+  color: #b30000;
+  margin: 0;
+}
+
+.college-info p {
+  margin: 2px 0;
+  color: #555;
+}
+
+header h1 {
+  color: #b30000;
+  margin-top: 10px;
+}
+
+/* Main */
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Add student */
+.add-student {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.add-student input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.add-student button {
+  background: #b30000;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.add-student button:hover { background: #8a0000; }
+
+/* Date section */
+.date-section {
+  margin: 15px 0;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+th {
+  background: #b30000;
+  color: #fff;
+}
+
+/* Buttons */
+.buttons {
+  text-align: center;
+  margin-top: 20px;
+}
+.buttons button {
+  margin: 5px;
+  padding: 10px 15px;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.buttons button:nth-child(1){ background: #28a745; }
+.buttons button:nth-child(2){ background: #17a2b8; }
+.buttons button:nth-child(3){ background: #dc3545; }
+.buttons button:hover { opacity: 0.9; }
+
+/* Report */
+.report {
+  margin-top: 20px;
+  background: #e9f7ef;
+  border-left: 6px solid #28a745;
+  padding: 15px;
+  border-radius: 6px;
+}
+
+/* Footer */
+footer {
+  background: #b30000;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+  font-size: 0.9rem;
+}
